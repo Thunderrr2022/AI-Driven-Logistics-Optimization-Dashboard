@@ -1,0 +1,15 @@
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=logistics_dashboard
+DB_USER=root
+DB_PASSWORD=your_password
+
+# Application Configuration
+DEBUG=True
+HOST=0.0.0.0
+PORT=8050
+
+# API Keys (if needed for external services)
+WEATHER_API_KEY=your_weather_api_key
+TRAFFIC_API_KEY=your_traffic_api_key
